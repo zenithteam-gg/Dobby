@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="dobby"
+version="1.0.0"
+displayName="Dobby"
+description="Un arbolito con IA que vive en tu mundo"
+
+[[dependencies.dobby]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
