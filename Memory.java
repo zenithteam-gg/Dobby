@@ -24,11 +24,13 @@ public class Memory {
         public boolean voz = true;
         public List<String> recuerdos = new ArrayList<>();
         public List<String> charla = new ArrayList<>();
+        public List<String> incidentes = new ArrayList<>();
     }
 
     public Map<String, Friend> jugadores = new HashMap<>();
     public List<String> personalidad = new ArrayList<>();
     public List<String> mundo = new ArrayList<>();
+    public List<String> dichas = new ArrayList<>();
     public String diaMensajes = "";
     public int mensajes = 0;
 

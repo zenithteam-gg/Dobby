@@ -33,7 +33,11 @@ public class DobbyEntity extends PathfinderMob {
     }
 
     @Override
-    public boolean hurt(DamageSource source, float amount) { return false; }
+    public boolean hurt(DamageSource source, float amount) {
+        // Nunca recibe dano, pero se da cuenta y se ofende.
+        if (!level().isClientSide && Director.INSTANCE != null) Director.INSTANCE.hurt(this, source);
+        return false;
+    }
 
     @Override
     public boolean removeWhenFarAway(double distance) { return false; }
@@ -44,7 +48,7 @@ public class DobbyEntity extends PathfinderMob {
     @Override
     protected InteractionResult mobInteract(Player player, InteractionHand hand) {
         if (!level().isClientSide && hand == InteractionHand.MAIN_HAND) {
-            player.sendSystemMessage(Director.say("¡Hola! Escribe o dime algo y te respondo."));
+            player.sendSystemMessage(Director.say("¡Hola! Escribime o decime algo y te respondo."));
         }
         return InteractionResult.sidedSuccess(level().isClientSide);
     }

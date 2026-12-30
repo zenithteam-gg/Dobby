@@ -102,7 +102,7 @@ public class Brain {
         gen.add("speech_config", speech);
         JsonObject body = new JsonObject();
         body.addProperty("model", Config.MODELO_VOZ.get());
-        body.addProperty("input", "Di con voz aguda, tierna y alegre, en español de Chile: " + text);
+        body.addProperty("input", "Di con voz aguda, tierna y alegre, con acento argentino rioplatense: " + text);
         body.add("response_format", part("type", "audio"));
         body.add("generation_config", gen);
         HttpRequest req = HttpRequest.newBuilder()
